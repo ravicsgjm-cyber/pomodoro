@@ -1,0 +1,98 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 16px;
+  background-color: #ba4949;
+  color: #fff;
+  font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+}
+
+.settings-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.settings-card h3 {
+  font-size: 1.5rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 32px 0;
+  text-align: left;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  font: inherit;
+  font-size: 1.25rem;
+}
+
+.btn-save {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 14px 0;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #ba4949;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-save:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-save:focus-visible {
+  outline: 3px solid #ffe08a;
+  outline-offset: 2px;
+}
+
+.btn-back {
+  display: block;
+  padding: 14px 0;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 8px;
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-back:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.field input:focus-visible,
+.btn-back:focus-visible {
+  outline: 3px solid #ffe08a;
+  outline-offset: 2px;
+}
